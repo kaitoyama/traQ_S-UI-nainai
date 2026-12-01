@@ -44,7 +44,7 @@
     "firebase": "^12.1.0",
     "helmet": "^7.2.0",
     "highlight.js": "^11.11.1",
-    "http-proxy-middleware": "^3.0.5",
+    "http-proxy-middleware": "^3.0.11",
     "idb-keyval": "^6.2.2",
     "livekit-client": "^2.15.6",
     "mitt": "^3.0.0",
